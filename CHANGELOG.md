@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.11](https://github.com/monitoring-forge/rotatewriter/compare/v0.0.10...v0.0.11) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/rotatewriter/pull/60
+
 ## [v0.0.10](https://github.com/monitoring-forge/rotatewriter/compare/v0.0.9...v0.0.10) - 2026-12-26
 
 - ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/rotatewriter/pull/55
